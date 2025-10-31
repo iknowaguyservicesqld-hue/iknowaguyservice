@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Know a Guy Service | Handyman, Lawncare, and More</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.6; color: #333; }
+    header { background: #2d6a4f; color: #fff; padding: 1.5rem 0; text-align: center; }
+    nav ul { display: flex; justify-content: center; list-style: none; background: #40916c; }
+    nav ul li { margin: 0 1rem; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: bold; }
+    nav ul li a:hover { text-decoration: underline; }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+      color: white; text-align: center; padding: 6rem 1rem;
+    }
+    .hero h1 { font-size: 3rem; text-shadow: 2px 2px 5px #000; }
+
+    section { padding: 2rem 1rem; max-width: 1000px; margin: auto; }
+    h2 { color: #1b4332; margin-bottom: 1rem; text-align: center; }
+
+    .services { display: flex; flex-wrap: wrap; justify-content: space-around; }
+    .service {
+      background: #f4f4f4; border-radius: 10px; padding: 1rem; margin: 0.5rem;
+      flex: 1 1 250px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .service h3 { color: #2d6a4f; margin-bottom: 0.5rem; }
+
+    form {
+      background: #f8f9fa; padding: 2rem; border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 100%; padding: 0.7rem; margin-bottom: 1rem;
+      border: 1px solid #ccc; border-radius: 5px;
+    }
+    form button {
+      background: #2d6a4f; color: white; border: none; padding: 0.8rem 1.5rem;
+      border-radius: 5px; cursor: pointer; font-size: 1rem;
+    }
+    form button:hover { background: #1b4332; }
+
+    footer {
+      background: #081c15; color: #fff; text-align: center; padding: 1rem;
+    }
+
+    @media(max-width: 768px) {
+      .services { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>I Know a Guy Service</h1>
+    <p>Your one-stop shop for handyman, lawncare, and repair needs!</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Need a Hand? You Know a Guy!</h1>
+    <p>Reliable. Affordable. Local.</p>
+  </div>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>🛠 Handyman Services</h3>
+        <p>From home repairs to small installations — no job too small.</p>
+      </div>
+      <div class="service">
+        <h3>🌿 Lawncare</h3>
+        <p>We keep your yard looking sharp with mowing, trimming, and cleanup.</p>
+      </div>
+      <div class="service">
+        <h3>🗑 Rubbish Removal</h3>
+        <p>Quick and clean junk removal for your home or business.</p>
+      </div>
+      <div class="service">
+        <h3>⚙ Small Engine Repair</h3>
+        <p>We fix mowers, snow blowers, and other small engines — fast and fair.</p>
+      </div>
+      <div class="service">
+        <h3>🔌 12V System Installs</h3>
+        <p>Automotive 12V wiring, lights, and accessories — done right the first time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At <strong>I Know a Guy Service</strong>, we take pride in being the reliable, friendly, and affordable choice for all your repair and maintenance needs. 
+    We’re a small local team that believes in doing things right — with honesty and hard work. Whether you need a light fixture installed, a mower tuned up, or your yard cleaned out, you know a guy who can get it done!</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="mailto:your@email.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="How can we help?" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 I Know a Guy Service. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
